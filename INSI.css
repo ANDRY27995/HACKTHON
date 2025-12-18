@@ -1,0 +1,80 @@
+/*INSI.css -menu horizontal*/
+/*root pour faire un style global*/
+:root{
+    --bg: #97c2ff;
+    --text: #1f0861;
+    --accent:hwb(210 46% 42%);
+    --hover:var(#0b0b0b)
+    --radius:var(8px)
+
+}
+/* reinitialisation legere pour la nav*/
+.main-nav{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+.main-nav a{
+    display: inline-block;
+    padding: .6rem 1rem; 
+    color: var(--text);
+    text-decoration: none;
+    border-radius: calc(var( --radius));
+    font-weight: 600;
+    transition: background 12s ease, color .13s ease,transform .08s ease;
+}
+/* hover et focus ( accessibilter)*/
+.main-nav a:rover,
+.main-nav a:focus{
+    background-color:rgba(233, 7,7, 0.79);
+    color: var(--accent);
+    outline: none;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px  rgb(166, 236, 166);
+}
+/* etat du lien courant/ actif*/
+.main-nav a :active,
+.main-nav a [ari-current="page"]{
+    background-color: var(--accent);
+    color: beige;
+    box-shadow: 0 6px 18px rgba(36,7,224, 0.79);
+    
+}
+/* petite mise en page du header*/
+.header{
+    background:  var(--bg);
+    padding: .6rem 1rem;
+    border-bottom: 1px solid rgba(0,11,34);
+    display: flex;
+    justify-content: center;/*centrer le text*/
+
+}
+/*responsive sur petit ecran*/
+@media(max-wight)
+.main-nav{
+    flex-direction: column;
+    align-items: stretch;
+    
+    gap: 0.25em;
+}
+.main-nav a{
+    text-align: center;
+    padding: .75rem;
+    
+    
+    
+
+}
+footer{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+
+
+}
